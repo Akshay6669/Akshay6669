@@ -1,16 +1,13 @@
-## Hi there 👋
+### Akshay Babu
 
-<!--
-**Akshay6669/Akshay6669** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer working in Kotlin — Compose, Room, coroutines, and the parts
+of an app that have to be correct rather than just fast.
 
-Here are some ideas to get you started:
+**[FairShare](https://github.com/Akshay6669/Fairshare)** — expense splitting built
+around exact money arithmetic. Amounts are integer cents, splits use the largest
+remainder method, and settlements resolve in at most n−1 payments. Tested on the
+JVM without an emulator.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+MS Computer Science, Governors State University.
+
+📫 akshayb6669@gmail.com
